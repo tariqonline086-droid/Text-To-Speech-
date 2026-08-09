@@ -1,0 +1,6 @@
+{
+  "name": "Text to Speech Generator",
+  "description": "AI-powered Text-to-Speech app with custom voices, emotion controls, multi-speaker mode, and audio export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
